@@ -8,7 +8,7 @@ klasörünü yayınlar; **`main`'e push = otomatik yayın**. Derleme adımı yok
 - `public/index.html`: Bilanly tanıtım (TR) · `public/gizlilik/`, `public/kosullar/`: yasal sayfalar
 - `public/shots/`: uygulama ekranları (yalnızca hayali örnek şirketler) · `public/og.png`: paylaşım görseli
 
-Asıl kaynak: Bilanly uygulama deposundaki `docs/site/` (`~/Desktop/patron_finans`, `mahsunse-maker/bilanly`).
+Asıl kaynak: Bilanly uygulama deposundaki `docs/site/` (`~/Projeler/patron_finans`, `mahsunse-maker/bilanly`).
 İkisini aynı tut: önce orada değiştir (yasal sayfalar `python3 docs/site/yasal_sayfalar.py` ile taslaklardan
 üretilir), sonra `public/` ve `wrangler.jsonc` dosyalarını buraya kopyalayıp push et. Doğrulamayı bilanly.app
 üzerinden yap (Türkiye ağından *.pages.dev açılmayabilir).
